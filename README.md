@@ -1,119 +1,101 @@
-![Software Engineering](https://github.com/bwire40/bwire40/blob/main/EMMANUEL%20BWIRE%20\(2\).png)
+![Software Engineering](https://raw.githubusercontent.com/bwire40/bwire40/main/EMMANUEL%20BWIRE%20%282%29.png)
 
 # 👋 Emmanuel Bwire
 
-**Software Engineer | Backend & Full-Stack Web Development**
+**Software Engineer · Laravel & Full-Stack Web Development**
 
-I design and build scalable web applications focused on real business workflows and long-term maintainability.
+I build maintainable web applications for real business workflows, with a primary focus on **Laravel**, REST APIs, database design, and modern JavaScript interfaces.
 
-My primary focus is backend engineering using **Laravel**, building robust APIs, data-driven platforms, and modern web interfaces powered by JavaScript.
+I enjoy turning complex requirements into clear systems, improving existing applications, and shipping reliable software that is easy to operate and extend.
 
-I enjoy working on meaningful products, improving system architecture, and collaborating with teams shipping production software.
-
----
-
-## 🚀 Engineering Focus
-
-* Backend development with **Laravel**
-* RESTful API design & integration
-* Full-stack web applications
-* Database architecture & optimization
-* System refactoring & performance improvements
-* Building production-ready platforms
+[Email](mailto:emmanuelbwire80@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bwire23) · [GitHub](https://github.com/bwire40)
 
 ---
 
-## 🧰 Core Technologies
+## Featured Projects
 
-### Backend
+### [Library Management System](https://github.com/bwire40/lm-library-app)
+
+A Laravel application for library operations and member management.
+
+- Manages users, books, genres, acquisitions, and overdue fees
+- Supports book reservations and double-booking prevention
+- Built with Laravel 12, SQLite, and server-rendered Blade views
+
+### [Pet Adoption & Accessories](https://github.com/bwire40/pet-shop-laravel)
+
+A Laravel and Tailwind application for pet adoption and accessory workflows.
+
+- [Source code](https://github.com/bwire40/pet-shop-laravel)
+- [Live preview](https://petty-edf583013c05.herokuapp.com/)
+
+### [Notes App](https://github.com/bwire40/notes-app)
+
+A Laravel-based notes application with a deployed live demo.
+
+- [Source code](https://github.com/bwire40/notes-app)
+- [Live demo](https://notes-app-main-kkonfe.laravel.cloud/)
+
+### [BuyMarket](https://github.com/bwire40/buymarket-website)
+
+A web commerce project built with Laravel and Blade.
+
+- [Source code](https://github.com/bwire40/buymarket-website)
+- [Live demo](https://buymarket-website-main-2hvcm9.laravel.cloud/)
+
+### Additional Applications
+
+- [Gemini Clone](https://gemini-clone-green-xi.vercel.app/) · React interface project
+- [Movieland](https://movieland-five-xi.vercel.app/) · Movie discovery app using a public API
+- [Weather App](https://myweather-api-app.vercel.app/) · API-driven weather application
+- [Travel Journal](https://my-travel-journal-app.vercel.app/) · Responsive React travel journal
+- [Responsive React App](https://responsive-react-app-roan.vercel.app/) · Responsive frontend implementation
+- [Portfolio](https://emmanuelbwire-porfolio.vercel.app/) · Personal portfolio website
+
+---
+
+## What I Work With
+
+**Backend:** PHP, Laravel, REST APIs, authentication, database modeling  
+**Frontend:** JavaScript, React, HTML, CSS, Tailwind CSS  
+**Data:** MySQL, SQLite  
+**Workflow:** Git, Linux, Docker, Postman
 
 <p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
-</p>
-
-### Frontend
-
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-</p>
-
-### Tools & Environment
-
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/>
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" alt="PHP"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="40" alt="Laravel"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" alt="MySQL"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" alt="React"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" alt="Docker"/>
 </p>
 
 ---
 
-## 📌 Featured Projects
+## Engineering Approach
 
-### Laravel Applications
-
-* https://github.com/bwire40/pet-shop-laravel
-* https://github.com/bwire40/lm-library-app
-* https://notes-app-main-kkonfe.laravel.cloud/
-* https://buymarket-website-main-2hvcm9.laravel.cloud/
-
-### Full-Stack & JavaScript Applications
-
-* https://gemini-clone-green-xi.vercel.app/
-* https://movieland-five-xi.vercel.app/
-* https://myweather-api-app.vercel.app/
-
-### Frontend Engineering
-
-* https://my-travel-journal-app.vercel.app/
-* https://responsive-react-app-roan.vercel.app/
-* https://emmanuelbwire-porfolio.vercel.app/
+- Design simple, maintainable systems before introducing complexity
+- Keep APIs predictable and backend workflows easy to understand
+- Improve database structure, performance, and application clarity
+- Build responsive interfaces around real user needs
+- Take ownership from implementation through deployment
 
 ---
 
-## 🤝 Open to Collaboration
+## Collaboration
 
-I’m interested in collaborating on:
+I am open to collaborating on Laravel platforms, SaaS products, API engineering, startup MVPs, system optimization, refactoring, and open-source web applications.
 
-* Laravel platforms & SaaS products
-* Backend/API engineering
-* Startup MVPs
-* System optimization & refactoring
-* Open-source web applications
+📧 **[emmanuelbwire80@gmail.com](mailto:emmanuelbwire80@gmail.com)**  
+💼 **[LinkedIn](https://www.linkedin.com/in/bwire23)**
 
 ---
 
-## 📫 Contact
-
-📧 **[emmanuelbwire80@gmail.com](mailto:emmanuelbwire80@gmail.com)**
-💼 **LinkedIn:** https://www.linkedin.com/in/bwire23
-
----
-
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bwire40&show_icons=true&theme=dracula" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=bwire40&layout=compact&theme=dracula" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api?username=bwire40&show_icons=true&theme=dracula&hide_border=true" height="150" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=bwire40&layout=compact&theme=dracula&hide_border=true" height="150" alt="Top languages"/>
 
 </div>
-
----
-
-## ⚡ Engineering Principles
-
-* Build maintainable systems
-* Prefer clarity over complexity
-* Ship working software consistently
-* Focus on real-world problem solving
-
----
-
-⭐ *Always open to meaningful collaborations and challenging engineering work.*
